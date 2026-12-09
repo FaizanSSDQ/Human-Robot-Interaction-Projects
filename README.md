@@ -19,9 +19,12 @@ design (research questions, protocol, consent, questionnaires, interview guide, 
 | Project | Question | System | Status |
 |---|---|---|---|
 | [**Privacy-Aware Camera Robot**](privacy-aware-camera-robot) | Can people next to a camera robot tell what it is sending, and does a physical shutter and head posture help more than a light alone? | ESP32-S3 pan/tilt robot, on-device face detection and redaction before the network, consent requested by the remote side and given at the robot, fail-closed policy, audit log | core verified in simulation (95 checks); firmware written, not yet run on hardware; study designed, not yet run |
+| [**Remote Lab Presence Robot**](remote-lab-presence-robot) | In a hands-on lab, does a remote student take part more through a small robot (gaze, gestures, a hand that stays up until answered, driving) than through a video call? | ESP32-S3 2WD robot with pan/tilt head and hand servo, WebSocket control with dead-man and obstacle stop, video that adapts to the Wi-Fi link, participation event log | core verified in simulation (74 checks); firmware not yet run on hardware; study designed, not yet run |
 | [**Wearable-Guided Rehabilitation Companion**](rehab-companion) | Does a socially expressive companion robot change motivation and movement quality during arm exercises, compared with the same feedback as numbers? | nRF52840 + BMI270 arm band (repetition detection and scoring over BLE), ESP32 robot with OLED face, servos and buzzer, two study conditions | built and verified in simulation; study designed, not yet run |
 
 ![Privacy-aware camera robot](privacy-aware-camera-robot/docs/img/system.png)
+
+![Remote lab presence robot](remote-lab-presence-robot/docs/img/system.png)
 
 ![Rehabilitation companion](rehab-companion/docs/img/system.png)
 
