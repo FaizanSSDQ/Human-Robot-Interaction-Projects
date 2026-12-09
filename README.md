@@ -18,7 +18,10 @@ design (research questions, protocol, consent, questionnaires, interview guide, 
 
 | Project | Question | System | Status |
 |---|---|---|---|
+| [**Privacy-Aware Camera Robot**](privacy-aware-camera-robot) | Can people next to a camera robot tell what it is sending, and does a physical shutter and head posture help more than a light alone? | ESP32-S3 pan/tilt robot, on-device face detection and redaction before the network, consent requested by the remote side and given at the robot, fail-closed policy, audit log | core verified in simulation (95 checks); firmware written, not yet run on hardware; study designed, not yet run |
 | [**Wearable-Guided Rehabilitation Companion**](rehab-companion) | Does a socially expressive companion robot change motivation and movement quality during arm exercises, compared with the same feedback as numbers? | nRF52840 + BMI270 arm band (repetition detection and scoring over BLE), ESP32 robot with OLED face, servos and buzzer, two study conditions | built and verified in simulation; study designed, not yet run |
+
+![Privacy-aware camera robot](privacy-aware-camera-robot/docs/img/system.png)
 
 ![Rehabilitation companion](rehab-companion/docs/img/system.png)
 
@@ -26,10 +29,12 @@ design (research questions, protocol, consent, questionnaires, interview guide, 
 
 - **Measure before you persuade:** a robot that praises a bad movement loses trust, so the sensing is verified first.
 - **Isolate the social part:** conditions differ only in how feedback is given, never in when or what.
-- **People first:** pilots with healthy adults; work with patients only with clinical partners and ethics approval; pseudonymous data; no video.
+- **People first:** pilots with healthy adults; work with patients only with clinical partners and ethics approval; pseudonymous data; no video recorded by any study.
+- **Privacy by construction:** cameras redact on the device, the person in the room has the last word, and the robot shows what it is doing.
 - **Open methods:** questionnaires, analysis scripts and protocols are written before data collection and kept in the repository.
 
----## 👤 About the Author
+---
+## 👤 About the Author
 
 **Faizan Saleem Siddiqui**, Embedded Firmware Engineer | Visiting Faculty | Research Scholar
 
